@@ -1,24 +1,26 @@
 {
-  "version": "1.3",
-  "code": 3,
+  "version": "1.4",
+  "code": 4,
   "notes": [
-    "See when each set came out",
-    "Updates now arrive inside the app",
-    "Pick several binder cards at once to remove or file them",
-    "Computer: missing cards per set, insights, wanted list, table, spreadsheet and print",
-    "Share Foilio with a friend from Settings"
+    "Grade check: centering from your photos, the corners up close and an estimate in PSA terms, plus an Is it real? list. No AI.",
+    "Show any card in Japanese or another language, matched to the closest printing. More facts on every card page.",
+    "Pack openings: type what the packs cost and see whether you came out ahead. Big pulls get a chime.",
+    "Alerts when a card you own moves a lot in price, and how sure each price is.",
+    "Lock Foilio with your screen lock, hide values with one tap, and a true black theme.",
+    "Your year in cards with badges, and want every missing card of a set with one tap.",
+    "Safer: updates are signed, and the computer link switches off after 20 wrong codes."
   ],
   "page": "https://github.com/SoulVoid0/foilio",
   "released": "2026-12-20",
   "android": {
     "url": "https://raw.githubusercontent.com/SoulVoid0/foilio/main/Foilio.apk",
-    "size": 24253082,
-    "sha256": "f8de7299dd83302e0e795982cde983d81e6f3900eaf7a72a657d70fdadf9a985"
+    "size": 24351462,
+    "sha256": "b0ba7cf2fc1cfd7efc4d52d697a4762e9ede38e64f929982d8eb363d34b6d180"
   },
   "windows": {
     "url": "https://raw.githubusercontent.com/SoulVoid0/foilio/main/Foilio-for-Windows.zip",
-    "version": "1.3.0",
-    "size": 413538,
-    "sha256": "febe0075c18e91fe4a8fb54a3ee94a3d9feeeaff53e3226c04bc5dce455aba3d"
+    "version": "1.4.0",
+    "size": 414447,
+    "sha256": "24baa61131bf43f4db0240b21ec67e9f415d9eba6ab7f29f440f4a5e9202e37e"
   }
 }
