@@ -1,23 +1,22 @@
 {
-  "version": "1.4.1",
-  "code": 5,
+  "version": "1.4.2",
+  "code": 6,
   "notes": [
-    "PSA prices without a login: what every grade of a card sold for opens inside Foilio, with separate prices for a PSA, BGS, CGC, SGC, TAG or ACE 10.",
-    "Pick holo or reverse holo and the card shows its own shine: holo in the picture, reverse holo around it. Tilt it with your finger.",
-    "Your copies sit right under the card's name. Tap one to change its version, condition, language, grade, price, folder or note.",
-    "Pick a grade with one tap instead of typing it."
+    "Official pictures for 841 more cards, among them the McDonald's sets, trainer galleries and shiny vaults. Cards you already have get theirs by themselves.",
+    "When nobody has a picture of a card, its page shows your own scan instead of a blank box.",
+    "PSA prices now sit right beside a card's value, and open correctly for McDonald's cards, promos and galleries."
   ],
   "page": "https://github.com/SoulVoid0/foilio",
   "released": "2026-12-21",
   "android": {
     "url": "https://raw.githubusercontent.com/SoulVoid0/foilio/main/Foilio.apk",
-    "size": 24351466,
-    "sha256": "fd222213fc103ece8c31e107f406951f8a7b14094250c2ae254c78a551cc60b3"
+    "size": 24372251,
+    "sha256": "5f50e0cea7aa8f1fdb2dbc437589f0912494b1fb0872b9ec438094b42fe93a48"
   },
   "windows": {
     "url": "https://raw.githubusercontent.com/SoulVoid0/foilio/main/Foilio-for-Windows.zip",
-    "version": "1.4.0",
-    "size": 414447,
-    "sha256": "24baa61131bf43f4db0240b21ec67e9f415d9eba6ab7f29f440f4a5e9202e37e"
+    "version": "1.4.2",
+    "size": 414608,
+    "sha256": "12291b2d749df01fd96887f3f8512492ee4bf19257c2c91752a86a248a224de6"
   }
 }

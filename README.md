@@ -17,8 +17,8 @@
 
 ## Get it
 
-- **Android phone:** [Download Foilio 1.4.1 for Android](https://github.com/SoulVoid0/foilio/raw/main/Foilio.apk) (23 MB)
-- **Windows computer:** [Download Foilio 1.4.0 for Windows](https://github.com/SoulVoid0/foilio/raw/main/Foilio-for-Windows.zip) (0.4 MB)
+- **Android phone:** [Download Foilio 1.4.2 for Android](https://github.com/SoulVoid0/foilio/raw/main/Foilio.apk) (23 MB)
+- **Windows computer:** [Download Foilio 1.4.2 for Windows](https://github.com/SoulVoid0/foilio/raw/main/Foilio-for-Windows.zip) (0.4 MB)
 
 ### Installing on Android
 1. Tap the Android link above on your phone, then **Download**. Chrome warns about every app that does not come from the Play Store: tap **Download anyway**.
@@ -30,11 +30,10 @@
 2. If Windows says it protected your PC, click **More info → Run anyway**.
 3. On your phone, open Foilio → **Binder** → gear icon → **Show your binder on a computer**, and type the code into Foilio on the computer. Both need to be on the same home network.
 
-## What is new in 1.4.1
-- PSA prices without a login: what every grade of a card sold for opens inside Foilio, with separate prices for a PSA, BGS, CGC, SGC, TAG or ACE 10.
-- Pick holo or reverse holo and the card shows its own shine: holo in the picture, reverse holo around it. Tilt it with your finger.
-- Your copies sit right under the card's name. Tap one to change its version, condition, language, grade, price, folder or note.
-- Pick a grade with one tap instead of typing it.
+## What is new in 1.4.2
+- Official pictures for 841 more cards, among them the McDonald's sets, trainer galleries and shiny vaults. Cards you already have get theirs by themselves.
+- When nobody has a picture of a card, its page shows your own scan instead of a blank box.
+- PSA prices now sit right beside a card's value, and open correctly for McDonald's cards, promos and galleries.
 
 ---
-Card data and prices from TCGdex, Cardmarket and TCGplayer. Values are estimates, not offers. Foilio is not made or endorsed by Nintendo, Creatures, GAME FREAK or The Pokémon Company.
+Card data and prices from TCGdex, Cardmarket and TCGplayer; some pictures from the Pokémon TCG API. Values are estimates, not offers. Foilio is not made or endorsed by Nintendo, Creatures, GAME FREAK or The Pokémon Company.
