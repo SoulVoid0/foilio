@@ -1,21 +1,18 @@
 {
-  "version": "1.4",
-  "code": 4,
+  "version": "1.4.1",
+  "code": 5,
   "notes": [
-    "Grade check: centering from your photos, the corners up close and an estimate in PSA terms, plus an Is it real? list. No AI.",
-    "Show any card in Japanese or another language, matched to the closest printing. More facts on every card page.",
-    "Pack openings: type what the packs cost and see whether you came out ahead. Big pulls get a chime.",
-    "Alerts when a card you own moves a lot in price, and how sure each price is.",
-    "Lock Foilio with your screen lock, hide values with one tap, and a true black theme.",
-    "Your year in cards with badges, and want every missing card of a set with one tap.",
-    "Safer: updates are signed, and the computer link switches off after 20 wrong codes."
+    "PSA prices without a login: what every grade of a card sold for opens inside Foilio, with separate prices for a PSA, BGS, CGC, SGC, TAG or ACE 10.",
+    "Pick holo or reverse holo and the card shows its own shine: holo in the picture, reverse holo around it. Tilt it with your finger.",
+    "Your copies sit right under the card's name. Tap one to change its version, condition, language, grade, price, folder or note.",
+    "Pick a grade with one tap instead of typing it."
   ],
   "page": "https://github.com/SoulVoid0/foilio",
-  "released": "2026-12-20",
+  "released": "2026-12-21",
   "android": {
     "url": "https://raw.githubusercontent.com/SoulVoid0/foilio/main/Foilio.apk",
-    "size": 24351462,
-    "sha256": "b0ba7cf2fc1cfd7efc4d52d697a4762e9ede38e64f929982d8eb363d34b6d180"
+    "size": 24351466,
+    "sha256": "fd222213fc103ece8c31e107f406951f8a7b14094250c2ae254c78a551cc60b3"
   },
   "windows": {
     "url": "https://raw.githubusercontent.com/SoulVoid0/foilio/main/Foilio-for-Windows.zip",
